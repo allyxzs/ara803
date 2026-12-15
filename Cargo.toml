@@ -1,0 +1,18 @@
+[package]
+name = "ara803"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 803 Música Generativa — composição assistida local em Rust, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara803"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara803"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
