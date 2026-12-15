@@ -1,0 +1,8 @@
+Tom C · progressão I-V-vi-IV · semente 42 · 96 BPM · 4 compassos · 10.0 s
+  I = C (maior · tônica)
+  V = G (maior · dominante)
+  vi = Am (menor · relativa menor)
+  IV = F (maior · subdominante)
+Eventos: 99 no total — melodia 27, acordes 12, baixo 12, bateria 48
+Melodia: D5 F5 D5 F5 F5 E5 D5 E5 C5 E5 G5 F5 D5 C5 C5 C5 C5 D5 E5 D5 C5 E5 D5 C5 D5 F5 D5
+MIDI escrito em exemplo/demo.mid (866 bytes)
